@@ -2,7 +2,7 @@
 
 # CONTEXT_ROUTING
 
-Version: v1.55
+Version: v1.56
 
 ## Purpose
 
@@ -649,7 +649,8 @@ Load:
 - frameworks/consultant-learning-map-example.md (if generating a person-level Learning Map)
 - frameworks/financial-analysis-for-consultants.md (if developing Company／Financial Analysis)
 - frameworks/si-project-literacy.md (if developing Capability II Skills that use ② and the learner lacks SI delivery experience — teaching material for the candidate Skill SI Project Literacy)
-- frameworks/client-advisor.md (if developing the candidate Skill Client Advisor — role, agenda, three questions; not counted in the 24 until formalized)
+- frameworks/client-advisor.md (if developing the candidate Skill Client Advisor — role, agenda, three questions, value for time, proposal gate; not counted in the 24 until formalized)
+- playbooks/executive-visit-prep.md (if the practice is a senior visit, not a classroom reading of the framework)
 - standards/slide-design.md (if developing Communication — candidate Evidence until the trial deck)
 - frameworks/capability-model.md (client-organization layers only — do not merge into the consultant map)
 - matching playbook / selfstudy pair for the Skill being developed (e.g. wbs-design.md / wbs-design-selfstudy.md)
@@ -665,7 +666,7 @@ Focus:
 - Junior first read is the Directory; Assessment is Assessor-owned (1on1 diagnostic). Do not ask the junior to fill the sheet alone
 - Capability IV entry material exists only for Company／Financial Analysis; remaining five Skills have Evidence without a learning pack
 - SI Project Literacy is a candidate Capability II Skill (Option B, v0.7): knowledge = Pass／Not Yet, judgment = L0–L4; linked to ② Skills via soft Prerequisite for SI未経験者 only. Chapter 5 Pilot = its L1→L2 check
-- Client Advisor is a candidate Capability III Skill (v0.7.1): pre-meeting card is role, the client's 3–5 priorities, and three questions. Formalization is two real executive debriefs. Memorizing a question bank is not the check. Not counted in the 24
+- Client Advisor is a candidate Capability III Skill (v0.7.2): pre-meeting card is role, the client's 3–5 priorities, three questions, at most two value-for-time pillars, and the proposal gate. Formalization is two real executive debriefs. Memorizing a question bank is not the check. Not counted in the 24
 - Next step = Capability Model × Current Level × Assignment (soft Prerequisite)
 
 Outputs:
@@ -1035,6 +1036,56 @@ Outputs:
 
 ---
 
+# Executive Visit Prep
+
+Load:
+- playbooks/executive-visit-prep.md
+- frameworks/client-advisor.md
+- knowledge/patterns/value-for-time-before-the-deck.md
+- knowledge/patterns/proposal-after-preconditions.md
+- knowledge/patterns/reframe-on-the-compass.md
+- knowledge/patterns/walk-in-as-peer.md
+- knowledge/patterns/agenda-is-not-the-project.md
+- knowledge/patterns/three-questions-per-meeting.md
+
+Focus:
+- The deck is checked against the visit card. A structural miss returns a task, not a copy edit
+- At most two value-for-time pillars
+- One point of view, conversational length, not a slide
+- The five conditions to buy and the eight conditions to submit a proposal are different lists
+- Buying influences only when the sale is complex
+- No client names, sample stories, or question scripts in tracked files
+
+Outputs:
+- Visit card
+- Deck review with a return task per failed check
+- Task list through the follow-up note
+
+---
+
+# Industry Gold Badge Review (EE&U)
+
+Load:
+- playbooks/industry-gold-badge-review.md
+- domains/energy-utilities.md (only if the question is the industry content, not the badge score)
+
+Focus:
+- Two solid evidences per theme. The twelve criteria are lenses
+- V2 is either a new opportunity or a significant increase in value or revenue
+- Written review is the operating default. One clarification round substitutes for the interview the form assumed
+- Approve only when all four themes are Strong or Sufficient
+- One past approval is a reference, not the minimum bar
+- Do not store applicant names, client names, or application text in tracked files
+- The SME decides Approve or Decline
+
+Outputs:
+- Recommended judgment
+- Four theme ratings, with criteria marked met, uncovered, or open
+- Feedback and the system comment, when asked
+- What this review could not verify
+
+---
+
 # Client Meeting / Advisor Conversation
 
 Load:
@@ -1042,6 +1093,10 @@ Load:
 - knowledge/patterns/walk-in-as-peer.md
 - knowledge/patterns/agenda-is-not-the-project.md
 - knowledge/patterns/three-questions-per-meeting.md
+- playbooks/executive-visit-prep.md (if the meeting is a C-suite or senior visit, a deck review, or a task breakdown)
+- knowledge/patterns/value-for-time-before-the-deck.md (if that visit is in scope)
+- knowledge/patterns/proposal-after-preconditions.md (if a proposal is the next step)
+- knowledge/patterns/reframe-on-the-compass.md (if the deck accepts the client's problem statement)
 - playbooks/stakeholder-activation-playbook.md (only if the issue is why a person will not act on a change)
 - frameworks/financial-analysis-for-consultants.md (if the gap is the client's financials)
 - standards/strategy-engagement-guide.md (if the meeting is to scope an engagement, not to set the relationship agenda)

@@ -78,7 +78,7 @@ Playbookが増えてもCapability自体は増減しない状態を目指し、�
 |---|---|---|
 | Stakeholder Diagnosis | Segment（誰から動かすか）とDiagnose（なぜ動かないか）で見立てる | `playbooks/stakeholder-activation-playbook.md`（横串 Ch2・Ch3） |
 | Communication | 意思決定者向けに構造化して伝える | `core/author-voice.md` §3〜4 |
-| Client Advisor〔候補〕 | 会議の前に役割・相手のアジェンダ・3問を決め、進捗説明の入室をやめる | `frameworks/client-advisor.md`（draft） |
+| Client Advisor〔候補〕 | 会議の前に役割・相手のアジェンダ・3問を決め、進捗説明の入室をやめる。役員訪問では時間対価値を2つまでと、提案ゲートを足す | `frameworks/client-advisor.md`（draft v1.1）、`playbooks/executive-visit-prep.md` |
 | Facilitation | ワークショップ・レビューを回す | `standards/scn-creation-guide.md` §Workshop |
 | Influence／Activation | 原因に応じた打ち手を選び、個別化し、行動が変わったかを観察する | `playbooks/stakeholder-activation-playbook.md`（横串 Ch4〜8）、`playbooks/operations-transition-playbook.md`（③ Ch7、定着化の文脈） |
 | Governance／Escalation | Steering等への報告・エスカレーションを設計する | `playbooks/cross-project-program-management.md` Ch8.5、`playbooks/program-governance-cadence.md` |
@@ -136,7 +136,7 @@ draftの教材を根拠にするSkill・Evidenceは、本文に〔候補〕と�
 |---|---|---|
 | Capability II「SI Project Literacy」（Skill） | `frameworks/si-project-literacy.md`（draft v0.6.1） | Chapter 5 PilotでSI未経験者1名がL1→L2のEvidence（Factから波及と質問を自力で出す）を満たすか判定し、Ownerが正式化を判断する |
 | Capability III「Communication」の追加Evidence | `standards/slide-design.md`（draft v0.1） | 実案件のデッキ1本で試行し、Ownerが本書のActive化を判断する |
-| Capability III「Client Advisor」（Skill） | `frameworks/client-advisor.md`（draft v1.0） | 実在の役員面談2件で、会議前カード（役割、アジェンダのギャップ、象限の違う3問）と会議後の行動対照を行い、OwnerがEvidenceとして使えると判断する。質問集の暗記は条件にしない |
+| Capability III「Client Advisor」（Skill） | `frameworks/client-advisor.md`（draft v1.1）、`playbooks/executive-visit-prep.md` | 実在の役員面談2件で、会議前カード（役割、アジェンダのギャップ、象限の違う3問、時間対価値は2つまで、提案ゲート）と会議後の行動対照を行い、OwnerがEvidenceとして使えると判断する。質問集の暗記は条件にしない |
 
 ---
 
@@ -377,13 +377,13 @@ AIとの協働：Segment・Diagnoseの一次仮説をAIに作らせることは�
 
 #### Client Advisor〔候補〕
 
-会議の前に役割・相手のアジェンダ・3問を決める型（`frameworks/client-advisor.md`）が教材。変革で人が動かない原因（Stakeholder Diagnosis）とも、資料のトーン（Communication）とも、案件の論点（問いを立てる）とも別である。§1.6。正式化まで24 Skillに数えない。質問集の暗記はEvidenceにしない。
+会議の前に役割・相手のアジェンダ・3問を決める型（`frameworks/client-advisor.md`）が教材。役員訪問の資料レビューとタスクは `playbooks/executive-visit-prep.md`。変革で人が動かない原因（Stakeholder Diagnosis）とも、資料のトーン（Communication）とも、案件の論点（問いを立てる）とも別である。§1.6。正式化まで24 Skillに数えない。質問集の暗記はEvidenceにしない。
 
 | Current | Target | Learning／OJT | Evidence | 判定者 |
 |---|---|---|---|---|
 | L0 | L1 | `frameworks/client-advisor.md` を読み、指導者と一緒に直近の会議1件を役割×幅で置き直す | 4象限（エキスパート／アドバイザー／ベンダー／パートナー）と、反応と設定の違い、質問の4象限を自分の言葉で説明できる | 指導者 |
-| L1 | L2 | 条件の異なる役員2名について、会議前カードを自分で作り、会議後に行動を対照する | 2件で、役割、相手の3〜5個と案件進捗の取り違え、少なくとも2象限に分かれた3問を自分の文で書け、会議後にベンダーの行動が残ったかを指摘できる | 指導者→OJT先PM |
-| L2 | L3 | 他者の会議前カードと会議後メモをレビューする | 複数の他者準備で、ベンダー入室、進捗をアジェンダにしたこと、閉じた質問か定型句、質問集の転記を発見し、なぜ問題か・どう書き直すかを示せる | Capability IIIの認定L4 Reviewer（Bootstrap期はCapability Owner） |
+| L1 | L2 | 条件の異なる役員2名について、会議前カードを自分で作り、会議後に行動を対照する | 2件で、役割、相手の3〜5個と案件進捗の取り違え、少なくとも2象限に分かれた3問、時間対価値は2つまで、提案してよいかを自分の文で書け、会議後にベンダーの行動が残ったかを指摘できる | 指導者→OJT先PM |
+| L2 | L3 | 他者の会議前カードと会議後メモをレビューする | 複数の他者準備で、ベンダー入室、進捗をアジェンダにしたこと、閉じた質問か定型句、質問集の転記、時間対価値が11のまま、8条件の前の提案書を発見し、なぜ問題か・どう書き直すかを示せる | Capability IIIの認定L4 Reviewer（Bootstrap期はCapability Owner） |
 | L3 | L4 | エキスパートまたはベンダーに固定された関係を、アドバイザー側へ動かす設計を複数経験する | 複数の非標準（相手が専門家を買っている、口座が多く生涯関係にできない、クレーム直後）で、どこまで姿勢を上げるかを判断し、理由を説明して他者に教えられる | Capability Owner |
 
 #### Facilitation
@@ -564,3 +564,4 @@ Capability I〜IIIが「型（プロセス・技法）」であるのに対し�
 | v0.6.5 | Capability II共通Prerequisite候補として `si-project-literacy.md` を登録（draft。Pilot後にPass／Not Yet化）。Directory・②本編／selfstudyから導線 |
 | v0.7 | §1.6「候補（Candidate）の扱い」を新設し、draft教材に依存するSkill・Evidenceは〔候補〕として置き、教材の試行後に正式化するルールにした。SI Project LiteracyをB案で接続（2026-09-27 Owner判断。独立Skill。知識2項目はPrerequisite Knowledge、判断3項目はL0〜L4 Evidence）。4 Skillとの関係は§1.5の推奨順序（SI未経験者のみ）で表す。Communicationに `standards/slide-design.md` 由来の〔候補〕Evidenceを追加。正式化までSkill数は24のまま |
 | v0.7.1 | Capability IIIに Client Advisor〔候補〕を追加。教材は `frameworks/client-advisor.md`。正式化まで24 Skill・Pilot worksheet・RoleのRequired Levelに数えない |
+| v0.7.2 | Client Advisor〔候補〕の会議前カードに、時間対価値は2つまでと提案ゲートを足す。実行は `playbooks/executive-visit-prep.md`。正式化条件は未達のまま。24には数えない |

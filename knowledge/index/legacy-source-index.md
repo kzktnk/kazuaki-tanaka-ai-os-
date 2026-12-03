@@ -692,8 +692,19 @@
 | Expert to Advisor レビュー／チェックリスト／ポートフォリオワークシート | `frameworks/client-advisor.md` §1–2、`knowledge/patterns/walk-in-as-peer.md` | 役割×幅の4象限。姿勢と行動の対照。会議前の2問。組織側の6条件 |
 | Agenda Setting レビュー／事業理解チェックリスト／専用会議ワークシート | `frameworks/client-advisor.md` §3、`knowledge/patterns/agenda-is-not-the-project.md` | 相手の3〜5個。反応→感知→設定。非対称。年に数回の一段下がり |
 | Power Questions レビュー／作成ワークシート／質問集 | `frameworks/client-advisor.md` §4–5、`knowledge/patterns/three-questions-per-meeting.md` | 性質、4象限、3問、野心→能力→ギャップ。質問の仕事の種類。定型句は引退。例文は未登録 |
+| C-suite／時間対価値／見解／買い手／枠／探される側／推進者／難しい会話（2026-12） | `frameworks/client-advisor.md` §6–12、`playbooks/executive-visit-prep.md`、`value-for-time-before-the-deck.md`、`proposal-after-preconditions.md`、`reframe-on-the-compass.md` | 4柱から2つまで。買う5条件と提出の8条件は別。羅針盤。事例本文と質問台本は未登録 |
 
-**未登録:** 質問集の本文、依頼文の文例、クイズ、口座名の枠。
+**未登録:** 質問集の本文、依頼文の文例、クイズ、口座名の枠、事例の本文、ワークシート。
+
+---
+
+## Program Line AL: EE&U Industry Gold Badge 審査（2026-12、判断のみ）
+
+原本はローカル。匿名ラベル: **EE&U industry gold badge review / 2026-12**。申請者シート、個人名、クライアント名、Guide Line の英文は不登録。
+
+| ローカル原本（種別） | 抽出先 | 登録範囲 |
+|---------------------|--------|---------|
+| SME Review Framework v1.0 と Guide Line A41、A47:B67 | `playbooks/industry-gold-badge-review.md` | 4テーマ×エビデンス2つ。V2 はまたは。書面の Clarify は1往復。過去の承認1件は最低線にしない |
 
 ---
 

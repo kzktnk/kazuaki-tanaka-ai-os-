@@ -22,6 +22,8 @@ Step-by-step execution methods for recurring work. See `ARCHITECTURE.md` §6.6.
 | `ai-utilization-roadmap.md` | Multi-year AI roadmap from capability, not from a use-case list |
 | `ai-poc-quality-review.md` | Buyer-side RAG / genAI PoC: ground truth, layers, Go/No-Go |
 | `offering-review.md` | Transformation offering: To-Be ≠ mechanism ≠ PMO ≠ change |
+| `executive-visit-prep.md` | C-suite / senior visit: prep card, deck review, task list |
+| `industry-gold-badge-review.md` | EE&U Industry Gold Badge: SME written review. SME decides |
 | `responsible-ai-assessment.md` | Turn RAI slogans into checks, evidence, and owners |
 | `rag-structure-diagnosis.md` | Search hits the right cell; the answer still maps the wrong metric |
 | `interim-connectivity.md` | Target private path blocked; minimal interim with an exit |

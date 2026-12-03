@@ -1,10 +1,10 @@
 # Knowledge Master Index
 
-**Version:** v1.49  
+**Version:** v1.50  
 **Status:** Active  
 **Owner:** Kazuaki Tanaka  
 **Document role:** Expandable 3–4 level map of the AI OS knowledge base  
-**Last updated:** 2026-11-14
+**Last updated:** 2026-12-03
 
 ---
 
@@ -72,7 +72,7 @@ kazuaki-tanaka-ai-os/
 ├── core/                       ← 8 files (kernel)
 ├── standards/                  ← 21 files (quality criteria)
 ├── frameworks/                 ← 38 files + thinking-patterns/
-├── playbooks/                  ← 24 playbooks (+ README)
+├── playbooks/                  ← 26 playbooks (+ README)
 ├── knowledge/
 │   ├── index/                  ← this file + domain indexes
 │   ├── source/                 ← preserved originals (LinkedIn, etc.)
@@ -322,6 +322,8 @@ knowledge/
 │   ├── issue-structuring-skill-2026-09.md
 │   ├── cutover-risk-governance-2026-10.md
 │   ├── client-advisor-masterclass-2026-10.md
+│   ├── client-advisor-c-suite-2026-12.md
+│   ├── industry-gold-badge-review-2026-12.md
 │   └── change-catalogue-screen-2026-11.md
 └── decisions/
     ├── diagnose-from-gateway-not-client-error.md
@@ -401,6 +403,9 @@ knowledge/
 | `walk-in-as-peer.md` | Decide expert vs advisor before the meeting; role × breadth; keep expertise, drop the vendor entrance |
 | `agenda-is-not-the-project.md` | Agenda is the client's 3–5 priorities, not project status; react → sense → set |
 | `three-questions-per-meeting.md` | Three questions, more than one quadrant; no question bank; retire clichés |
+| `value-for-time-before-the-deck.md` | At most two value-for-time pillars before the deck; executives buy time |
+| `proposal-after-preconditions.md` | Eight submit-preconditions before a proposal; five buy-preconditions are a different list |
+| `reframe-on-the-compass.md` | Expand strategy, enterprise, implementation, or change; leave the client in the frame |
 
 ---
 
@@ -415,6 +420,8 @@ playbooks/
 ├── ai-utilization-roadmap.md
 ├── ai-poc-quality-review.md
 ├── offering-review.md
+├── executive-visit-prep.md
+├── industry-gold-badge-review.md
 ├── responsible-ai-assessment.md
 ├── rag-structure-diagnosis.md
 ├── private-it-rfp-vendor-selection.md
@@ -1432,6 +1439,38 @@ CONTEXT_ROUTING.md  →  Client Meeting; Consultant Enablement
 
 ---
 
+### AY. Executive visit prep — C-suite modules (2026-12)
+
+```text
+Local Sobel Client Advisor Masterclass 2021–2022 — PDFs not archived
+        ↓ generalize (stories, question scripts, worksheets excluded)
+frameworks/client-advisor.md (v1.1, §6–12)
+playbooks/executive-visit-prep.md
+knowledge/patterns/value-for-time-before-the-deck.md
+knowledge/patterns/proposal-after-preconditions.md
+knowledge/patterns/reframe-on-the-compass.md
+        ↓ record
+knowledge/migrations/client-advisor-c-suite-2026-12.md
+        ↓ task routing
+CONTEXT_ROUTING.md  →  Executive Visit Prep; Client Meeting
+```
+
+---
+
+### AZ. EE&U Industry Gold Badge review (2026-12)
+
+```text
+Local SME review draft + Industry Badge Guide Line — originals not archived
+        ↓ generalize (applicant sheets and names excluded)
+playbooks/industry-gold-badge-review.md
+        ↓ record
+knowledge/migrations/industry-gold-badge-review-2026-12.md
+        ↓ task routing
+CONTEXT_ROUTING.md  →  Industry Gold Badge Review
+```
+
+---
+
 ## Level 4 — CONTEXT_ROUTING Task Map (summary)
 
 Full detail in `CONTEXT_ROUTING.md`. High-traffic routes:
@@ -1442,8 +1481,10 @@ Full detail in `CONTEXT_ROUTING.md`. High-traffic routes:
 | Customer weekly/monthly status | `deliverable-archetypes.md` Archetype J, `author-voice.md`, `project-management-policy-layer.md`, `support-effort-classification.md`, `change-agent-vs-communication-plan.md` / `unowned-work-in-effort-analysis.md` / `buyer-side-gap-vs-vendor-pmo.md` as needed, cadence / cross-project playbooks |
 | IT strategy | `frameworks/it-strategy-foundations.md`, `standards/it-strategy-engagement-guide.md`, `playbooks/strategy-scn.md` (if SCN → projectization) |
 | Strategy engagement / SCN | `consulting-strategy-process.md`, `strategy-engagement-guide.md`, `strategic-capability-network.md`, `scn-creation-guide.md`, `playbooks/strategy-scn.md` (sequence / Gate 1), `wbs-design.md` if Gate 2 WBS, `scn-as-landscape-not-completeness.md` if overlaying running PJs, `issue-structuring-reserves-three-judgments.md` if first-pass scoping or a How-first question, `.cursor/skills/issue-structuring/SKILL.md` if producing the memo |
-| Consultant enablement / skill map | `skill-playbook-directory.md` (learner first read), `consultant-capability-skill-model.md` (v0.7.1, Manager SoT; 〔候補〕 not counted), `consultant-role-responsibility-model.md` (Required Level), `pilot-assessment-strategy-consultant.md` if Assessor 1on1, `financial-analysis-for-consultants.md` if Company／Financial Analysis, `si-project-literacy.md` if Cap II / ② and learner lacks SI experience (candidate Skill material), `client-advisor.md` if developing the candidate Skill Client Advisor, `consultant-learning-map-example.md` if generating a map, `capability-model.md` (client org — do not merge) |
-| Client meeting / advisor conversation | `frameworks/client-advisor.md`, `walk-in-as-peer.md`, `agenda-is-not-the-project.md`, `three-questions-per-meeting.md`; activation playbook only if the issue is why a person will not act |
+| Consultant enablement / skill map | `skill-playbook-directory.md` (learner first read), `consultant-capability-skill-model.md` (v0.7.2, Manager SoT; 〔候補〕 not counted), `consultant-role-responsibility-model.md` (Required Level), `pilot-assessment-strategy-consultant.md` if Assessor 1on1, `financial-analysis-for-consultants.md` if Company／Financial Analysis, `si-project-literacy.md` if Cap II / ② and learner lacks SI experience (candidate Skill material), `client-advisor.md` and `playbooks/executive-visit-prep.md` if developing the candidate Skill Client Advisor, `consultant-learning-map-example.md` if generating a map, `capability-model.md` (client org — do not merge) |
+| Executive visit prep | `playbooks/executive-visit-prep.md`, `frameworks/client-advisor.md`, `value-for-time-before-the-deck.md`, `proposal-after-preconditions.md`, `reframe-on-the-compass.md` |
+| Industry Gold Badge review (EE&U) | `playbooks/industry-gold-badge-review.md`; `domains/energy-utilities.md` only if the industry content itself is in question |
+| Client meeting / advisor conversation | `frameworks/client-advisor.md`, `walk-in-as-peer.md`, `agenda-is-not-the-project.md`, `three-questions-per-meeting.md`; visit playbook if the task is a C-suite visit, deck review, or task list; activation playbook only if the issue is why a person will not act |
 | PMO / transformation | `frameworks/transformation-pmo.md`, `playbooks/pmo-function-standup.md`, `playbooks/program-governance-cadence.md`, `playbooks/strategy-scn.md` (upstream Gate 1), `playbooks/cross-project-program-management.md` (§8.8 if reviewing issue-list response plans), `frameworks/si-project-literacy.md` (if SI未経験 and ② facts cannot yet become blast-radius questions), `playbooks/operations-transition-playbook.md` (Gate 3–5), `playbooks/stakeholder-activation-playbook.md` (if a specific person must act), `knowledge/patterns/related-project-external-coordination-radar.md` (if adjacent/external radar), `knowledge/patterns/topology-map-vs-issue-log.md` (if diagram is asked to carry issues), `knowledge/patterns/interim-as-confirmation-set.md` (if interim walks every extracted row), `knowledge/patterns/stay-then-repropose-on-handover.md` (if sponsor / PMO owner is changing and continuation is being locked outgoing), `knowledge/patterns/final-cut-hands-over-decision-themes.md` (if a final report walks issue rows or treats schedule / workshop mode as locked), `knowledge/patterns/pgmo-presence-via-client-stance.md` (if presence lost to trusted incumbent), `knowledge/patterns/buyer-side-gap-vs-vendor-pmo.md` (if vendor PMO is treated as buyer-side gap cover), `knowledge/patterns/transformation-practice-case-pack.md` (if internal practice packaging), `standards/pmo-operating-guide.md`, `knowledge/patterns/project-management-policy-layer.md` (if project-layer policy TOC), Archetype J if customer status, `frameworks/change-management.md` |
 | DX grand design | `frameworks/dx-grand-design.md`, change / roadmap as needed |
 | New venture assessment | `frameworks/new-venture-three-track-assessment.md` |
